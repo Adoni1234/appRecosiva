@@ -1,0 +1,15 @@
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/bin/Debug/net8.0/AppRecursiva
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/bin/Debug/net8.0/AppRecursiva.deps.json
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/bin/Debug/net8.0/AppRecursiva.runtimeconfig.json
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/bin/Debug/net8.0/AppRecursiva.dll
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/bin/Debug/net8.0/AppRecursiva.pdb
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.AssemblyInfoInputs.cache
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.AssemblyInfo.cs
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.csproj.CoreCompileInputs.cache
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.sourcelink.json
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.dll
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/refint/AppRecursiva.dll
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.pdb
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/AppRecursiva.genruntimeconfig.cache
+/Volumes/ADONI_DRIVE/DEVELOPMENT/EstructuraDatosCS/AppRecursiva/obj/Debug/net8.0/ref/AppRecursiva.dll
